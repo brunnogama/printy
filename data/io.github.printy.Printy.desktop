@@ -1,0 +1,17 @@
+[Desktop Entry]
+Name=Printy
+Comment=Captura de tela estilo Flameshot com anotações
+Comment[en]=Flameshot-style screenshot and annotation tool
+Exec=printy --delay 250
+Icon=printy
+Terminal=false
+Type=Application
+Categories=Graphics;Utility;GTK;GNOME;
+Keywords=screenshot;print;captura;flameshot;annotate;anotar;
+StartupNotify=false
+X-GNOME-UsesNotifications=true
+Actions=SetupShortcut;
+
+[Desktop Action SetupShortcut]
+Name=Configurar tecla Print para o Printy
+Exec=printy --setup-shortcut

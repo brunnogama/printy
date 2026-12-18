@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c71d8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff7800"/>
+      <stop offset="100%" stop-color="#e01b24"/>
+    </linearGradient>
+  </defs>
+  <!-- GNOME squircle base -->
+  <rect x="10" y="10" width="108" height="108" rx="26" fill="url(#bg)"/>
+  <!-- Dashed selection frame -->
+  <rect x="26" y="28" width="76" height="58" rx="8" fill="rgba(255,255,255,0.14)"
+        stroke="#ffffff" stroke-width="4" stroke-dasharray="10 6"/>
+  <!-- Corner handles -->
+  <circle cx="26" cy="28" r="5.5" fill="#ffffff"/>
+  <circle cx="102" cy="28" r="5.5" fill="#ffffff"/>
+  <circle cx="26" cy="86" r="5.5" fill="#ffffff"/>
+  <circle cx="102" cy="86" r="5.5" fill="#ffffff"/>
+  <!-- Annotation arrow -->
+  <path d="M40 72 L78 42" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M62 41 L82 39 L75 58 Z" fill="url(#accent)"/>
+  <!-- Bottom GNOME shutter pill -->
+  <rect x="44" y="96" width="40" height="14" rx="7" fill="rgba(20,20,24,0.82)"/>
+  <circle cx="64" cy="103" r="4.5" fill="#ffffff"/>
+</svg>
